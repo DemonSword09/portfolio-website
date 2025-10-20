@@ -30,7 +30,7 @@ body {
 
 /* Hero section background and layout migrated from inline styles in Hero.tsx */
 .hero-background {
-  background-image: url('/profile.svg');
+  background-image: url('/portfolio-website/images/profile.svg');
   background-repeat: no-repeat;
   background-position: right top;
   background-size: 50%;

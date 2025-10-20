@@ -13,7 +13,7 @@ const projectsData = [
       "Deployed the machine learning model on Kaggle for public access and demonstration.",
     ],
     tags: ["Generative AI", "Python", "PyTorch", "Flutter"],
-    image: "/images/GAN.png",
+    image: "/portfolio-website/images/GAN.png",
     githubUrl:
       "https://colab.research.google.com/drive/1Z6_Xl_malSgazsjxto2YYJhXZ6ZIq0Ux",
     accentColor: "bg-purple-400/20",
@@ -26,7 +26,7 @@ const projectsData = [
       "Implemented and evaluated SMA and SARIMA models for time-series prediction.",
     ],
     tags: ["Python", "Pandas", "Numpy", "Scipy"],
-    image: "/images/forecasting.png",
+    image: "/portfolio-website/images/forecasting.png",
     githubUrl:
       "https://colab.research.google.com/drive/1axg27_JZ_YRfOHGjgik2QPROP2HsstOt",
     accentColor: "bg-blue-400/20",
@@ -40,7 +40,7 @@ const projectsData = [
       "Developed a robust GraphQL API backend using Node.js and Express.",
     ],
     tags: ["Next.js", "Node.js", "GraphQL", "Redis", "PostgreSQL"],
-    image: "/images/cpms.png",
+    image: "/portfolio-website/images/cpms.png",
     githubUrl: "https://github.com/DemonSword09/Car-Parking-Management-System",
     accentColor: "bg-green-400/20",
   },

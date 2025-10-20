@@ -44,7 +44,7 @@ const Hero = () => {
         {/* Action Button */}
         <div className="mt-8">
           <a
-            href="/Harsh_Sawaji_Resume.pdf" // Ensure your resume PDF is in the /public folder
+            href="/portfolio-website/Harsh_Sawaji_Resume.pdf" // Ensure your resume PDF is in the /public folder
             download
             className="bg-gray-800 text-white font-bold py-3 px-6 rounded-md hover:bg-gray-700 transition duration-300"
           >
